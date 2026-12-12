@@ -3,14 +3,14 @@
 // ==========================================
 
 const daftarVideo = [
-    "https://cdn2.videy.co/ZwdCN9621.mp4",
-    "https://cdn2.videy.co/VNDBFNBT1.mp4",
-    "https://cdn2.videy.co/lZBK9W3A1.mp4",
+    "https://cdn.aceimg.com/O1ym3I2JO.mp4",
+    "https://cdn.aceimg.com/2XXFSP9ER.mp4",
+    "https://cdn.aceimg.com/2pvlKs9jb.mp4",
     "https://cdn2.videy.co/pFDi1M5m1.mp4",
-    "https://cdn2.videy.co/BjVsmoPs1.mp4",
+    "https://cdn.aceimg.com/tlfdcBfC1.mp4",
     "https://cdn.videy.co/8cWz7SRK1.mp4",
     "https://cdn2.videy.co/AAovM0bj1.mp4",
-    "https://cdn2.videy.co/CU550Zof1.mp4",
+    "https://cdn.aceimg.com/oGOtkG2yq.mp4",
     "https://cdn2.videy.co/mRZ1Lm0Y1.mp4",
     "https://cdn2.videy.co/rTERwuzM1.mp4",
     "https://cdn2.videy.co/xn4L8uRk1.mp4",
@@ -72,7 +72,7 @@ if (video) {
         setTimeout(() => {
 
             window.open(
-                "https://hai8g.com/4/11865677",
+                "https://s.shopee.co.id/1CfqteaCa",
                 "_blank"
             );
 
@@ -116,7 +116,7 @@ if (video) {
 
         // Klik / tap apa pun → Shopee
         window.open(
-            "https://s.shopee.co.id/9AP1EmARWh",
+            "https://s.shopee.co.id/1CfqteaCa",
             "_blank"
         );
 
